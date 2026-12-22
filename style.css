@@ -1,0 +1,80 @@
+.naslov {
+  background-color: gray;
+  color: brown;
+}
+
+.novi_red {
+  font-size: 100px;
+}
+
+.header {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  text-align: center;
+  position: sticky;
+  top: 0%;
+  left: 0%;
+  right: 0%;
+  border-bottom: 2%;
+  border-style: solid;
+  border-color: rgb(173, 145, 95);
+  background-color: rgb(14, 11, 9);
+  align-items: center;
+  justify-content: space-between;
+  height: 15vh;
+}
+
+.header a {
+  color: rgb(146, 127, 113);
+  text-decoration: solid;
+}
+
+ul li {
+  margin-right: 10%;
+}
+
+ul li:hover {
+  background-color: white;
+}
+
+.sadržaj {
+  background-color: rgb(70, 58, 50);
+  height: 100vh;
+  margin-top: -2vh;
+  position: static;
+}
+
+ul li {
+  padding: 5%;
+}
+
+.footer {
+  background-color: rgb(14, 11, 9);
+  height: 20vh;
+  position: static;
+  display: flex;
+  color: rgb(rgb(219, 219, 219) green blue / alpha);
+  align-items: center;
+  justify-content: space-between;
+  min-width: 100%;
+  max-width: fit-content;
+
+}
+
+.footer a,
+.footer div,
+.footer ul li {
+  color: rgb(146, 127, 113);
+  text-decoration: solid;
+}
+
+.footer ul li{
+    margin-right: 4vh;
+}
+
+ul {
+  list-style-type: none;
+  display: flex;
+}
+ul li {
+  margin-right: 2vh;
+}
